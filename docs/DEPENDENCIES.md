@@ -9,8 +9,8 @@ Allowed licenses: MIT, Apache-2.0, BSD-2-Clause, BSD-3-Clause, ISC. Microsoft's 
 | `CommunityToolkit.Mvvm` | 8.4.2 | transitive | MIT | Microsoft | allowed |
 | `Microsoft.Data.Sqlite` | 11.0.0 | transitive | MIT | Microsoft | allowed |
 | `Microsoft.Data.Sqlite.Core` | 11.0.0 | transitive | MIT | Microsoft | allowed |
-| `Microsoft.Extensions.DependencyInjection` | 10.0.13 | direct | MIT | Microsoft | allowed |
-| `Microsoft.Extensions.DependencyInjection.Abstractions` | 10.0.13 | transitive | MIT | Microsoft | allowed |
+| `Microsoft.Extensions.DependencyInjection` | 10.0.14 | direct | MIT | Microsoft | allowed |
+| `Microsoft.Extensions.DependencyInjection.Abstractions` | 10.0.14 | transitive | MIT | Microsoft | allowed |
 | `Microsoft.Extensions.Logging.Abstractions` | 10.0.3 | transitive | MIT | Microsoft | allowed |
 | `Microsoft.Web.WebView2` | 1.0.3719.77 | transitive | file: LICENSE.txt | Microsoft | exception: WebView2 SDK, brought in by the Windows App SDK; Microsoft license terms (ClipBench never uses it: an architecture test forbids it) |
 | `Microsoft.Windows.AI.MachineLearning` | 2.4.89 | transitive | file: license.txt | Microsoft | exception: Windows ML runtime, brought in by the Windows App SDK; Microsoft license terms |

@@ -15,8 +15,8 @@ ClipBench is MIT-licensed (see `LICENSE`). The release also contains the softwar
 | SQLitePCLRaw (`SQLitePCLRaw.core`, `bundle_e_sqlite3`, `provider.e_sqlite3`, `config.e_sqlite3`), by Eric Sink | 3.0.5 | Apache-2.0 | beside the program |
 | SQLite (`e_sqlite3.dll`, from the `SQLite` package by Eric Sink), by the SQLite developers | 3.53.4 | Public domain | beside the program |
 | CommunityToolkit.Mvvm, by Microsoft and the .NET Foundation | 8.4.2 | MIT | beside the program |
-| Microsoft.Extensions.DependencyInjection, by Microsoft | 10.0.13 | MIT | beside the program |
-| Microsoft.Extensions.DependencyInjection.Abstractions, by Microsoft | 10.0.13 | MIT | beside the program |
+| Microsoft.Extensions.DependencyInjection, by Microsoft | 10.0.14 | MIT | beside the program |
+| Microsoft.Extensions.DependencyInjection.Abstractions, by Microsoft | 10.0.14 | MIT | beside the program |
 
 The Visual C++ runtime that the text-recognition libraries need is to ship beside the program from Phase 10, under Microsoft's redistribution terms, and gets its row then. The full MIT and Apache-2.0 texts ship with the installer and the portable zip (Phase 10 checklist).
 

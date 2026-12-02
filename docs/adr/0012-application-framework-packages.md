@@ -11,9 +11,9 @@ Phase 4 builds the app shell. It needs a way to write view models without boiler
 | Package | Version | License | Publisher | Used by |
 |---|---|---|---|---|
 | CommunityToolkit.Mvvm | 8.4.2 | MIT | Microsoft (.NET Foundation) | `ClipBench.Presentation`, for observable properties and commands |
-| Microsoft.Extensions.DependencyInjection | 10.0.13 | MIT | Microsoft | `ClipBench.App`, the composition root |
+| Microsoft.Extensions.DependencyInjection | 10.0.14 | MIT | Microsoft | `ClipBench.App`, the composition root |
 
-The restored lock files are the authority for the rest. Beyond the two, restore pulls in only `Microsoft.Extensions.DependencyInjection.Abstractions` (10.0.13, MIT, Microsoft). CommunityToolkit.Mvvm has no dependencies on .NET 10. The architecture tests allow exactly these references: Presentation may use the toolkit, App may use dependency injection, and Core, Storage and the Windows layer use no package of this ADR.
+The restored lock files are the authority for the rest. Beyond the two, restore pulls in only `Microsoft.Extensions.DependencyInjection.Abstractions` (10.0.14, MIT, Microsoft). CommunityToolkit.Mvvm has no dependencies on .NET 10. The architecture tests allow exactly these references: Presentation may use the toolkit, App may use dependency injection, and Core, Storage and the Windows layer use no package of this ADR.
 
 ## Considered options
 
