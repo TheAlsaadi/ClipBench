@@ -11,9 +11,9 @@ ClipBench is MIT-licensed (see `LICENSE`). The release also contains the softwar
 | Windows ML (`Microsoft.Windows.AI.MachineLearning`, with ONNX Runtime and DirectML), by Microsoft, brought in by the Windows App SDK; ClipBench never uses it | 2.4.89 | Microsoft license terms (in the package) | beside the program |
 | System.Numerics.Tensors, by Microsoft and the .NET Foundation, brought in by the Windows App SDK | 9.0.0 | MIT | beside the program |
 | .NET runtime, by Microsoft and the .NET Foundation | 10 | MIT | beside the program (self-contained) |
-| Microsoft.Data.Sqlite, by Microsoft and the .NET Foundation | 10.0.12 | MIT | beside the program |
-| SQLitePCLRaw (`SQLitePCLRaw.core`, `bundle_e_sqlite3`, `provider.e_sqlite3`), by Eric Sink | 2.1.12 | Apache-2.0 | beside the program |
-| SQLite (`e_sqlite3.dll`), by the SQLite developers | bundled with SQLitePCLRaw 2.1.12 | Public domain | beside the program |
+| Microsoft.Data.Sqlite, by Microsoft and the .NET Foundation | 11.0.0 | MIT | beside the program |
+| SQLitePCLRaw (`SQLitePCLRaw.core`, `bundle_e_sqlite3`, `provider.e_sqlite3`, `config.e_sqlite3`), by Eric Sink | 3.0.5 | Apache-2.0 | beside the program |
+| SQLite (`e_sqlite3.dll`, from the `SQLite` package by Eric Sink), by the SQLite developers | 3.53.4 | Public domain | beside the program |
 | CommunityToolkit.Mvvm, by Microsoft and the .NET Foundation | 8.4.2 | MIT | beside the program |
 | Microsoft.Extensions.DependencyInjection, by Microsoft | 10.0.13 | MIT | beside the program |
 | Microsoft.Extensions.DependencyInjection.Abstractions, by Microsoft | 10.0.13 | MIT | beside the program |

@@ -21,6 +21,10 @@ All versions were read from the nuspec files on nuget.org on 2026-10-13. No advi
 
 The native library is SQLite 3.53.3 according to the SQLitePCL.raw release notes for 2.1.12. SQLite itself is in the public domain. The restored lock files are the authority for what is actually pulled in, and the architecture tests fail if the storage library references any other package.
 
+### Update (2026-12-02)
+
+Dependabot moved the provider to `Microsoft.Data.Sqlite` 11.0.0 (PR #28), which uses `SQLitePCLRaw` 3.0.5. In that line the native library is no longer in `SQLitePCLRaw.lib.e_sqlite3`. It is in a package of its own, `SQLite` 3.53.4, by the same author (Eric Sink), with `e_sqlite3.dll` for win-x64 and win-arm64. Its license file says SQLite is in the public domain (<https://sqlite.org/copyright.html>). A new `SQLitePCLRaw.config.e_sqlite3` (Apache-2.0) chooses that library. Nothing in ClipBench's code changed. The license audit (`scripts/audit-dependencies.ps1`) lists `SQLite` as a named public-domain exception, and `THIRD_PARTY_NOTICES.md` names every package at its new version. The note below about the 3.0 line is out of date: the provider now uses it.
+
 ## Considered options
 
 - **SQLCipher or another whole-database encryption build.** Rejected in ADR 0003. It needs a different native build to maintain and audit.
