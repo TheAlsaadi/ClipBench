@@ -22,7 +22,7 @@
   <ItemGroup Label="Property tests (ADR 0020)">
     <PackageVersion Include="FsCheck" Version="3.6.0" />
     <PackageVersion Include="FsCheck.Xunit.v3" Version="3.6.0" />
-    <PackageVersion Include="FSharp.Core" Version="11.0.101" />
+    <PackageVersion Include="FSharp.Core" Version="11.0.102" />
   </ItemGroup>
 
   <ItemGroup Label="Storage (ADR 0008)">
